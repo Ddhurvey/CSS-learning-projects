@@ -1,0 +1,19 @@
+.parent{
+    height: auto;
+    width: 200px;
+    border:2px inset blanchedalmond;
+    margin: auto;
+    padding: 20px 70px;
+    text-align: center;
+}
+.child{
+    height: 50%;
+    width: 50%;
+    border: 2px outset grey ;
+    margin: auto;
+    padding: 10px;
+}
+h1,h4{
+    background-color: aqua;
+    text-align: center;
+}

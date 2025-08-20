@@ -1,0 +1,25 @@
+h1{
+    background: linear-gradient(blue,green,orange,pink);
+}
+#section1{
+    background:linear-gradient(to right,grey,white,blue)
+}
+#section2{
+    background: linear-gradient(to bottom left, pink,yellow,black);
+}
+#section3{
+    background: radial-gradient(circle,red ,green,blue);
+}
+#section4{
+    background: radial-gradient(grey,white,black);
+}
+#section5{
+    background: linear-gradient(to top right, green,black,white,red);
+}
+#footer{
+    background: radial-gradient(circle, green,white,red,blue);
+}
+body{
+    background: linear-gradient(#ff09af,#ff99ff,#aaf090);
+    background-color: transparent;
+}

@@ -1,0 +1,52 @@
+#header{
+    background-color: cadetblue;
+    border: 5px ridge cyan;
+    text-align: center;
+    color: aliceblue;
+}
+#header:hover{
+    opacity: 0.1;
+}
+body{
+    background-color: whitesmoke;
+    text-align: justify;
+}
+div{
+    margin:50px;
+}
+#div1{
+    border: 3px inset grey;
+    background-color: green;
+    opacity: 0.6;
+    text-transform: capitalize;
+}
+#div2{
+    border: 3px inset grey;
+    background-color: blue;
+    opacity: 0.9;
+}
+#div3{
+    border: 3px inset grey;
+    background-color: greenyellow;
+}
+#div3:hover{
+    opacity: 0.3;
+}
+#div4{
+    border: 3px inset black;
+    height: 100%fit-content;
+    width: 100% fit-content;
+    padding-left: 200px;
+}
+#footer{
+    background-color: black;
+    border: 5px ridge cyan;
+    text-align: center;
+    color: aliceblue;
+}
+#footer:hover{
+    opacity: 0.6;
+}
+img:hover{
+    opacity: 0.2;
+}

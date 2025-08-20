@@ -1,0 +1,49 @@
+body{
+    background: url(CR7.jpg);
+    background-size: cover;
+    margin: 50px;
+    padding: auto;
+    background-color: yellow;
+}
+.diva{
+    background: url(RONALDO.webp);
+    background-size: cover;
+    border: 10px groove green;
+    margin:50px 10px 25px 10px;
+}
+.divb{
+    background: url(RUN.webp);
+    background-size: cover;
+    border: 10px inset red;
+    margin: 50px 10px 25px 10px;
+}
+.p1{
+    text-align: justify;
+    background-color:transparent yellow;
+}
+.p2{
+    text-align: justify;
+}
+.h{
+    background: url(CR7.jpg);
+    color:snow;
+    text-align: center;
+    text-decoration: double;
+    background-size: contain;
+    background-repeat: repeat-x;
+    margin: 10px 10px 10px 10px;
+
+}
+h4{
+    background: url(RUN.webp);
+    background-size: cover;
+    border: 2px black dashed;
+    color: aliceblue;
+    text-align: center;
+    padding: 15px;
+    border-radius: 90px;
+    -webkit-border-radius: 90px;
+    -moz-border-radius: 90px;
+    -ms-border-radius: 90px;
+    -o-border-radius: 90px;
+}

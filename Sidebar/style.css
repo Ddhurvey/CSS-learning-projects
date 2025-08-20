@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background-image: url(photo.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+header, footer {
+  background-color: #0D0A09;
+  font-size: 2rem;
+  text-align: center;
+  color: blue;
+}
+
+footer {
+  margin-top: 35%;
+}
+
+/* Hide checkbox */
+#check {
+  display: none;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  width: 250px;
+  height: 100%;
+  background-color: #212524;
+  left: -260px;
+  top: 0;
+  transition: all 0.4s ease;
+  z-index: 1000;
+}
+
+#check:checked ~ .sidebar {
+  left: 50px;
+}
+
+.container-two {
+  position: relative;
+  height: 100%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-text {
+  font-size: 2rem;
+  color: white;
+}
+
+.btn_one {
+  position: fixed;
+  left: 15px;
+  top: 15px;
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+  z-index: 1100;
+}
+
+.btn_two {
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+}
+
+.div {
+  font-size: 1.5rem;
+  background-color: transparent;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+  display: inline-block;
+  width: 100%;
+  padding: 8px 0;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.5rem;
+}

@@ -1,0 +1,25 @@
+/* this is paragraph comment */
+P{
+    color:white;
+    background-color: black;
+/* this is paragraph class comment */
+}
+.pc{
+    color: aqua;
+}
+/* this is second paragraph class comment */
+.pg{
+    color: blue;
+}
+/* that is h1 id comment */
+#h{
+    color: brown;
+}
+/* that is p1 id comment */
+#p1{
+    color: green;
+}
+/* that is pg class comment */
+.pg-first{
+    color: blue;
+}

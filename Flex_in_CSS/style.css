@@ -1,0 +1,102 @@
+/* That is for Universel tag */
+*{
+    margin: 0px 20px;
+    padding: 0px;
+}
+/* That is Header */
+header{
+    background:linear-gradient(to right,#4E71FF);
+    color:#ffffff;
+    font-family:Manrope;
+    font-weight: 900;
+    font-family: 'Courier New', Courier, monospace;
+    height:60px;
+    text-align: center;
+}
+/* That is main */
+main{
+    background-color:whitesmoke;
+}
+/* That is for every children section */
+section{
+    background-color: #BBFBFF;
+    color: #000000;
+    border: 1px solid #ffffff;
+}
+/* That is for first container */
+.container1{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.First1,.First3{
+    width: 20%;
+}
+.First2{
+    width: 60%;
+}
+
+.container2{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.second1{
+    width: 60%;
+}
+.second3{
+    width: 10%;
+}
+.second2{
+    width: 30%;
+}
+
+.container3{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.third1{
+    width: 10%;
+}
+.third2{
+    width: 20%;
+}
+.third3{
+    width: 60%;
+}
+
+
+.container4{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.fourth1{
+    width: 20%;
+}
+.fourth2{
+    width: 10%;
+}
+.fourth3{
+    width: 20%;
+}
+.fourth4{
+    width: 10%;
+}
+.fourth5{
+    width: 20%;
+}
+
+
+
+
+/* That is Footer */
+footer{
+    background:linear-gradient(to right,#4E71FF);
+    color:#ffffff;
+    font-family:Manrope;
+    font-weight: 900;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}

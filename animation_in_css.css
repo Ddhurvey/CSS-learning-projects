@@ -1,0 +1,107 @@
+body{
+    background:url(CR7.jpg);
+}
+header{
+    border: 2px solid white;
+    text-align: center;
+    background:radial-gradient( circle,orange,white,green);
+}
+@keyframes changecolor{
+    0%{
+        background-color: red;
+        border-radius: 10%;
+        -webkit-border-radius: 10%;
+        -moz-border-radius: 10%;
+        -ms-border-radius: 10%;
+        -o-border-radius: 10%;
+}
+    20%{
+        background-color: blue;
+        border-radius: 20%;
+        -webkit-border-radius: 20%;
+        -moz-border-radius: 20%;
+        -ms-border-radius: 20%;
+        -o-border-radius: 20%;
+}
+    50%{
+        background-color: aqua;
+        width: 300px;
+        border-radius: 50%;
+        -webkit-border-radius: 50%;
+        -moz-border-radius: 50%;
+        -ms-border-radius: 50%;
+        -o-border-radius: 50%;
+}
+    70%{
+        background-color:chocolate;
+        width: 400px;
+        border: 20%;
+    }
+    100%{
+        background-color: yellow;
+        width:100%;
+        border-radius: 0%;
+        -webkit-border-radius: 0%;
+        -moz-border-radius: 0%;
+        -ms-border-radius: 0%;
+        -o-border-radius: 0%;
+}
+}
+.animation{
+    height: 200px;
+    width: 200px;
+    background-color: green;
+    animation-name: changecolor;
+    animation-duration: 6s;
+    /* animation-delay: 2s; */
+    animation-timeline:initial;
+    animation-iteration-count: infinite;
+}
+
+
+
+.animation2{
+    height: 200px;
+    width: 200px;
+    background-color: green;
+    animation-name: changecolor;
+    animation-duration: 6s;
+    /* animation-delay: 2s; */
+    animation-timeline:initial;
+    animation-iteration-count: infinite;
+    /* animation-direction: reverse; */
+    /* animation-direction: alternate; */
+    animation-direction: alternate-reverse;
+    animation-timing-function: ease-in-out;
+}
+.animation3{
+    height: 200px;
+    width: 200px;
+    background-color: green;
+    animation-name: changecolor;
+    animation-duration: 6s;
+    /* animation-delay: 2s; */
+    animation-timeline:initial;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+    animation-direction: alternate;
+    animation-timing-function: ease-in;
+
+}
+.animation4{
+    height: 200px;
+    width: 200px;
+    background-color: green;
+    animation-name: changecolor;
+    animation-duration: 6s;
+    /* animation-delay: 2s; */
+    animation-timeline:initial;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+    animation-timing-function: ease-out;
+}
+footer{
+    border: 2px solid white;
+    text-align: center;
+    background:linear-gradient(to left,green,orange,white);
+}

@@ -1,0 +1,18 @@
+h1,h4{
+    background-color: antiquewhite;
+    border: 2px solid;
+    text-align: center;
+
+}
+#green{
+    color: green;
+}
+#blue{
+    color: blue;
+}
+#initial{
+    color: initial;/*jo value default liya jata hai intial value hota hai*/
+}
+#inherit{
+    color: inherit; /* jo value parent  se liya jata hai vo value inherit value hai*/
+}

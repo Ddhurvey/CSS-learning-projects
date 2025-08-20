@@ -1,0 +1,97 @@
+body{
+    background: url(RONALDO.webp);
+    background-size: cover;
+}
+h1{
+    background: url(RONALDO.webp);
+    text-align: center;
+    color: aliceblue;
+    border: 10px inset grey;
+    padding: 5px;
+    text-shadow: 3px 10px 3px hotpink ;
+}
+h4{
+    background-color: chartreuse;
+   text-align: center;
+    color:blue;
+    border: 10px inset grey;
+    padding: 10px;
+}
+.div1{
+    border: 2px solid red;
+    background-color: aqua transparent;
+}
+.div2{
+    border: 2px solid red;
+    background-color:  transparent;
+    margin: 15px 0px;
+
+}
+.div3{
+    border: 2px solid red;
+    background-color:  transparent;
+    margin: 15px 0px;
+    padding: 10px 0px 10px 400px;
+}
+.section6{
+    writing-mode: vertical-lr;
+    color: aliceblue;
+    -webkit-writing-mode: vertical-lr;
+    -ms-writing-mode: vertical-lr;
+    text-align: right;
+    direction: rtl;
+    
+}
+.section7{
+    /*padding: 10px 0px 10px 300px;
+    */writing-mode: vertical-lr;
+    color: red;
+    -webkit-writing-mode: vertical-r;
+    -ms-writing-mode: vertical-r;
+}
+.section1{
+    text-align: justify;
+    background-color:bisque ;
+    text-decoration: underline;
+    white-space:inherit;
+}
+.section2{
+    text-align: justify;
+    background-color:antiquewhite;
+    text-decoration:overline;
+    text-transform: capitalize;
+    white-space:nowrap;
+
+}
+.run{
+    height: 50px;
+    width: 100px;
+    vertical-align:middle; /*image mein text ka design display karne ke liye*/
+    padding: 15px 5px;
+}
+.section3{
+    text-align: justify;
+    background-color: azure;
+    text-transform: lowercase;
+    text-shadow: 2px;
+    
+    letter-spacing: 5px;
+}
+.section4{
+    text-align: justify;
+    background-color: beige;
+    text-transform: uppercase;
+    text-decoration: wavy;
+    text-indent: 25px;
+}
+.section5{
+    text-align: justify;
+    direction: rtl;/* text ko write to left likhne ke liye*/
+    background-color: blanchedalmond;
+    line-height: 30px;
+    word-spacing: 10px;
+}
+section{
+    border: 0.5px blue dashed;
+    margin: 10px;
+}

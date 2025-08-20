@@ -1,0 +1,26 @@
+header{
+    background:linear-gradient(to top left, green,blue,red);
+    text-align: center;
+}
+body{
+    background:radial-gradient(circle,green,orange,white);
+}
+h2{
+    background-color:black;
+    text-align: center;
+}
+#div1{
+    background: url(CR7.jpg);
+    background-size: cover;
+    color: aqua;
+    text-align: justify;
+}
+p::first-letter{
+    font-size: 30px;
+    color: red;
+}
+footer{
+    text-align: center;
+    background-color: black;
+    color: aqua;
+}

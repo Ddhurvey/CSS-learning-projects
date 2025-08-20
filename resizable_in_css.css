@@ -1,0 +1,22 @@
+#section1{
+    background-color: aquamarine;
+    border: 2px groove green;
+    margin: 20px;
+    height: 200px;
+    width: auto;
+    overflow:scroll;
+    /* resize: both; */
+    /* resize: horizontal; */
+    resize: vertical;
+}
+#header,h4{
+    background-color: blanchedalmond;
+    border: 2px green inset;
+}
+#section2{
+    height: 200px;
+    width: 200px;
+    border: 2px grey solid;
+    overflow: hidden;
+    resize: both;
+}

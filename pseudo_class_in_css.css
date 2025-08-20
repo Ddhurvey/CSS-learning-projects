@@ -1,0 +1,30 @@
+h1,h4{
+    background-color: blueviolet;
+    border: 2px red solid;
+
+}
+li:nth-child(odd){
+    color: brown;
+}
+input:focus{
+    border: 5px ridge red;
+}
+p:first-child,:nth-child(3),:nth-child(5){
+    color: aqua;
+}
+p::first-letter{
+    font-size: 35px;
+    color: red;
+
+}
+h1::before{
+    content: url(favicon/apple-touch-icon.png);
+}
+h1::after{
+    content: " Heading After";
+    text-align: center;    
+}
+::selection{
+    color: green;
+    background-color: aqua;
+}

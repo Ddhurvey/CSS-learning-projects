@@ -1,0 +1,41 @@
+#h {
+    border-top: 2px solid orange;
+    border-bottom: 2px solid green;
+    background: linear-gradient(to right, orange, white, white, green);
+    text-align: center;
+}
+
+h4 {
+    background: linear-gradient(to top left, orange, white, green);
+    border-top: 2px solid orange;
+    border-bottom: 2px solid green;
+    text-align: center;
+}
+
+h3 {
+    border-top: 0.1px solid orange;
+    border-bottom: 0.1px solid green;
+}
+
+#block {
+    border: 3px solid gray;
+    height: 200px;
+    width: 200px;
+    display: block;
+}
+
+#inline {
+    border: 3px solid grey;
+    display: inline;
+    height: 200px;
+    width: 200px;
+    /* display:none; */
+    /* visibility: hidden; */
+}
+
+#block-inline {
+    border: 3px solid grey;
+    height: 200px;
+    width: 200px;
+    display: inline-block;
+}

@@ -1,0 +1,55 @@
+header,footer{
+    background-color: aliceblue;
+    border: 2px green inset;
+    text-align: center;
+    margin: auto;
+    padding: 0px;
+    height: auto;
+    width: auto;
+    cursor:alias;
+}
+.div1{
+    background-color: #f9f9f9;
+    border: 1px solid #cccccc;
+    cursor: pointer;
+}
+
+.p1{
+    color: #333333;
+}
+.div2{
+    background-color: #d0e8f2;
+    border: 1px solid #90caf9;
+    cursor: all-scroll;
+}
+.p2{
+    color: #0a1f44;
+}
+.div3{
+    background-color: #fcead7;
+    border: 1px solid #f5b97a;
+    cursor: cell;
+}
+.p3{
+    color: #5e3b1b;
+}
+.div4{
+    background-color: #e0f7da;
+    border: 1px solid #81c784;
+    cursor: crosshair;
+}
+.p4{
+    color: #1b5e20;
+}
+.div5{
+    background-color: #f3e5f5;
+    border: 1px solid #ba68c8;
+    cursor: progress;
+}
+.p5{
+    color: #4a148c;
+}
+body{
+    background-image: url(CR7.jpg);
+    background-size: cover;
+}

@@ -1,0 +1,102 @@
+header{
+    border: 2px ridge green;
+    text-align: center;
+    color:black;
+    margin: 0px;
+    font-weight: bolder;
+    text-shadow: 10px 4px 3px rgba(57, 12, 221, 0.829);
+    background-color:wheat;
+}
+
+body{
+    background:url(RONALDO.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+p{
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight:lighter;
+    margin: 10PX;
+    font-style: italic;
+
+}
+footer{
+    border: 2px ridge green;
+    text-align: center;
+    color:aliceblue;
+    margin: 20px 0px 20px 0px;
+    padding: 0px 0px;
+}
+.div1{
+    border: 2px dashed rgb(69, 216, 11);
+    margin: 5px 0px;
+}
+.section1{
+    border: 2px dashed goldenrod;
+    margin: 5px 10px;
+}
+.div2{
+    border: 2px dashed rgb(69, 216, 11);
+    margin: 5px 0px;
+}
+.section2{
+    border: 2px dashed blue;
+    margin: 5px 10px;
+}
+.div3{
+    border: 2px dashed rgb(69, 216, 11);
+    margin: 5px 0px;
+}
+.section3{
+    border: 2px dashed darkcyan;
+    margin: 5px 10px;
+}
+.div4{
+    border: 2px dashed rgb(69, 216, 11);
+    margin: 5px 0px;
+}
+.section4{
+    border: 2px dashed hotpink;
+    margin: 5px 10px;
+    text-align:justify;
+    font-variant: small-caps;
+    font-family: Roboto;
+}
+div{
+    color: lightyellow;
+}
+.p1{
+    text-align: justify;
+    font-family: Arial, sans-serif;
+}
+.p2{
+    font-family: Helvetica, sans-serif;
+}
+.p3{
+    font-family: Verdana, sans-serif;
+}
+.p4{
+    font-family: Tahoma, sans-serif	;
+}
+.p5{
+    font-family: Times New Roman, serif	;
+}
+.p6{
+    font-family: Georgia, serif	;
+}
+.p7{
+    font-family: Courier New, monospace	;
+}
+.p8{
+    font-family: Lucida Console, monospace	;
+}
+.p9{
+    font-family: Trebuchet MS, sans-serif	;
+}
+.p10{
+    font-family: Impact, sans-serif	;
+}
+.p11{
+    font-family: Comic Sans MS, cursive	;
+}

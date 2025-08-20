@@ -1,0 +1,44 @@
+/* Element Selector */
+header,footer{
+    background-color: aqua;
+    border: 2px solid green;
+    text-align: center;
+    border-radius:90px;
+}
+li{
+    color: red;
+}
+/* Id selector */
+#list2{
+    color: green;
+}
+/* Class selector */
+.list5{
+    color: lightblue;
+}
+/* Pseudo Class */
+a:hover{
+    color: red;
+}
+/* Pseudo Elements */
+p::first-line{
+    color: red;
+}
+a[href="https://www.google.com"]{
+    color: black;
+}
+input[type="password"]{
+    color: blueviolet;
+}
+*{
+    border: 1px solid red;
+}
+div a{
+    color: aqua;
+}
+div>a{
+    color: blanchedalmond;
+}
+div+a{
+    color: brown;
+}

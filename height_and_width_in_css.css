@@ -1,0 +1,22 @@
+.div1{
+    border: 5px dashed greenyellow;
+    height: 30vh;
+    width: 40vw;
+    /* min-width: 300px;
+    max-width: 600px;
+    min-height: 100px;
+    max-height: 800px; */
+    
+    background: url(CR7.jpg);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    margin: auto;
+    text-align: center;
+    display: flex;
+    align-items: center;
+}
+body{
+    border: 3px red solid;
+    margin: auto;    
+}

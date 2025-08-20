@@ -1,0 +1,16 @@
+header,footer{
+    background-color: yellowgreen;
+    color: black;
+    text-align: center;
+    border: 2px dashed yellow;
+}
+nav{
+    background-color: violet;
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size:2rem;
+    font-weight: 800;
+}

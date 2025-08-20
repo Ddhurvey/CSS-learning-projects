@@ -1,0 +1,33 @@
+header{
+    background-color: aqua;
+    text-align: center;
+    text-transform:uppercase;
+    text-shadow: 5px 3px 1px green;
+    border: 1px solid green;
+    box-shadow: 5px 3px 1px green;
+    
+}
+footer{
+    background-color: yellowgreen;
+}
+img{
+    border: 1px solid gray;
+    width: 500px;
+    height: 400px;
+    object-fit: contain;
+    /* object-fit: fill; */
+    /* object-fit: cover; */
+    /* object-position: top center; */
+    object-position: center;
+}
+iframe{
+    border: 1px solid gray;
+    width: 400px;
+    height: 300px;
+    /* object-fit: contain; */
+    /* object-fit: fill; */
+    /* object-fit: cover; */
+    /* object-position: top center; */
+    object-fit: scale-down;
+    object-position:end center;
+}

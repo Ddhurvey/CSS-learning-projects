@@ -1,0 +1,40 @@
+h1{
+    background-color:antiquewhite;
+    border: 2px gray outset;
+}
+h4{
+    background-color:antiquewhite;
+    border: 2px gray outset;
+}
+body{
+    background: url(CR7.jpg);
+    background-size: cover;
+}
+table{
+    color:whitesmoke;
+    border: 2px red solid;
+    /* border-collapse: collapse; */
+    border-spacing: 10px 15px;
+    caption-side: bottom;
+    empty-cells: hide;
+    table-layout: auto;
+    width: 100%;
+
+}
+caption{
+    border: 2px solid red;
+}
+th{
+    border: 1px solid red;
+    height: 40px;
+    background-color: green;
+}
+td{
+    border: 1px solid red;
+    height: 20px;
+    padding: 5px ;
+    text-align: start;
+    text-decoration: line-through;
+    margin: 30px;
+    
+}

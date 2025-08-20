@@ -1,0 +1,127 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+header,footer{
+    background-color: chocolate;
+    text-align: center;
+    text-shadow: 5px 5px 2px azure;
+    padding: 20px;
+    border: 1px dashed rebeccapurple;
+    box-shadow: 0px 4px 1px royalblue;
+}
+h2{
+    background-color: antiquewhite;
+    text-align: start;
+    padding: 20px;
+    margin: 10px;
+}
+/* This is For All Layout */
+.grid-items{
+    background-color: wheat;
+    border: 1px solid red;
+    padding: 10px;
+    font-size: 20px;
+}
+/* This is First  layout CSS */
+.layout1{
+    background-color: aquamarine;
+    padding: 20px;
+    display: grid;
+    grid-template-areas: "Header Header Header Header Header Header"
+     "Menu Main Main Main Right-section Right-section "
+      "Menu Footer Footer Footer Footer Footer";
+      grid-gap:10px;
+}
+
+#grid1{
+    grid-area:Header;  
+    background-color:  #ffcccc; 
+}
+#grid2{
+    grid-area: Menu;
+    background-color: #ccffcc;
+}
+#grid3{
+    grid-area: Main;
+    background-color: #ccccff;
+}
+#grid4{
+    grid-area: Right-section;
+    background-color: #ffffcc;
+}
+#grid5{
+    grid-area: Footer;
+    background-color: #ffccff;
+}
+
+/* This is second layout CSS */
+
+.layout2{
+    background-color: aquamarine;
+    padding: 20px;
+    display: grid;
+    grid-template-areas:"Header Header Header Header Header Header "
+    "Menu Main Main Main Main Ad1 "
+    "Menu Main Main Main Main Ad1 "
+    "Menu Main Main Main Main Ad1 "
+    "Ad2 Main Main Main Main Ad1 "
+    "Footer Footer Footer Footer Footer Footer";
+      grid-gap:10px;
+}
+#grid-1{
+    grid-area:Header;   
+}
+#grid-2{
+    grid-area: Menu;
+}
+#grid-3{
+    grid-area: Main;
+}
+#grid-4{
+    grid-area: Ad1;
+}
+#grid-5{
+    grid-area: Ad2;
+}
+#grid-6{
+    grid-area: Footer;
+}
+
+
+
+
+
+/* This is Third layout CSS */
+
+.layout2{
+    background-color: aquamarine;
+    padding: 20px;
+    display: grid;
+    grid-template-areas:"Header Header Header Header Header Header "
+    "Menu Main Main Main Main Ad1 "
+    "Menu Main Main Main Main Ad1 "
+    "Menu Main Main Main Main Ad1 "
+    "Ad2 Main Main Main Main Ad1 "
+    "Footer Footer Footer Footer Footer Footer";
+      grid-gap:10px;
+}
+#grid-1{
+    grid-area:Header;   
+}
+#grid-2{
+    grid-area: Menu;
+}
+#grid-3{
+    grid-area: Main;
+}
+#grid-4{
+    grid-area: Ad1;
+}
+#grid-5{
+    grid-area: Ad2;
+}
+#grid-6{
+    grid-area: Footer;
+}

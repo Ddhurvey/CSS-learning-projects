@@ -1,0 +1,32 @@
+body {
+  background: linear-gradient( orange, white, green);
+  margin: 0;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+h1{
+    text-align: center;
+    border: 2px orange groove;
+} 
+footer{
+  text-align: center;
+  border: 1px green groove;
+}
+
+ul{
+    /* list-style-type: circle; */
+    /* list-style-type: armenian; */
+    /* list-style: auto; */
+    /* list-style-type: disc; */
+    /* list-style-type: georgian; */
+    list-style-type: square;
+
+}
+ol{
+    /* list-style-type: disc; */
+    /* list-style-type: lower-alpha; */
+    /* list-style-type: lower-latin; */
+    list-style-type: none;
+
+}

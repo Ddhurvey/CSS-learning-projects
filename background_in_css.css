@@ -1,0 +1,25 @@
+#bg{
+    background-color: aqua;
+    background-image: url("RONALDO.webp")/*,url(RUN.webp)*/;
+    /* background-repeat: no-repeat; */
+    /* background-image: repeat-x; */
+    /* background-position: right top; */
+    /* background-position: center center; */
+    /* background-size: 100%; */
+    background-size:cover;
+    text-align:justify;
+    border: 2px #ff0000;
+}
+body{
+    background-color:antiquewhite;
+}
+.pg{
+    background-color: aqua;
+    text-align: center;
+}
+h1{
+    background-color: lightblue;
+    background: url(https://cdn-media-1.freecodecamp.org/imgr/MJAkxbh.png);
+    color: blue;
+}
+

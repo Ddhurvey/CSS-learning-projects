@@ -1,0 +1,42 @@
+header{
+    border: 3px groove red;
+    border-radius: 30px;
+    background-color: aquamarine;
+    text-align: center;
+    font-family: 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+body{
+    background-image: url(back.webp);
+    background-size: cover;
+}
+.div1{
+    border: 2px outset green;
+    height: 200px;
+    width: auto;
+    margin: 20px 10px;
+    width: 50%;
+    background-image: url(Ronaldo\ &\ Messi.avif);
+    background-size: cover;
+    /* background-repeat: no-repeat; */
+    /* background-position: -118px 0px; */
+
+}
+
+.div2{
+    border: 1px inset gray;
+    box-shadow: 5px 10px 3px teal;
+    background-color: aqua;
+    background-image: url(RUN.webp);
+    filter: brightness(.6);
+    background-size: contain;
+    color: aquamarine;
+    -webkit-filter: brightness(.9);
+    margin: 10px;
+
+}
+footer{
+    border: 2px solid green;
+    text-align: center;
+    color: aqua;
+    margin-top: 400px;
+}

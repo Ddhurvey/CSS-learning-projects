@@ -1,0 +1,53 @@
+.section1{
+    width: 70%;
+    float: left;
+    background-color: chartreuse;
+}
+.section2{
+    width: 30%;
+    float: left;
+    background-color:rosybrown;
+}
+body{
+    background-color: antiquewhite;
+}
+header{
+    background-color: burlywood;
+    text-align: center;
+    border: 2px red ridge;
+}
+.div1{
+    border: 2px groove gold;
+    margin-bottom:500px;
+    margin-top: 10px;
+}
+footer{
+    background-color: rgb(148, 230, 16);
+    text-align: center;
+    border: 2px red ridge;
+}
+h2{
+    font-size:30px;
+}
+@media screen and (max-width: 768px){
+    .section1{
+        width: 50%;
+    }
+    .section2{
+        width: 50%;
+    }
+}
+@media screen and (max-width: 400px){
+    .section1{
+        width: 100%;
+        color: aliceblue;
+        background-color: black;
+    }
+    .section2{
+        width: 100%;
+    }
+}
+img{
+    width: 100%;
+    height: auto;
+}

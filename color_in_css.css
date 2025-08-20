@@ -1,0 +1,23 @@
+h1{
+    color: rgb(255, 255,255);/* white font in RGB*/
+    background-color:rgb(0, 0,0,0.8);/* balck background in RGBA*/
+}
+/* hex CODE in paragraph 1 & 2*/
+#first{
+    color: #ff0000;
+}
+#second{
+    color:#00ffff;
+}
+/* HSU code in paragraph 3 & 4 */
+#third{
+    color: hsl(20,360%, 50%);
+}
+/* HSUA code in paragraph 3 & 4 */
+#fourth{
+    color: hsl(20,360%, 50%,0.5);
+}
+/* back ground color as color name in paragraph */
+.pg{
+    background-color: blanchedalmond;
+}

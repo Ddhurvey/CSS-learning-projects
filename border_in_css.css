@@ -1,0 +1,55 @@
+p{
+    text-align: justify;
+    line-height: 20px;
+    padding: 10px;
+    margin: 10px;
+    
+}
+.solid{
+    border: solid 2px red;
+    background: url(RUN.webp);
+    background-size: cover;
+}
+.dotted{
+    border: dotted 3px blue;
+    background-color: antiquewhite;
+    border-radius: 50px;
+}
+.dashed{
+    border: dashed 4px green;
+    background: url(RONALDO.webp);
+    background-size: cover;
+}
+.double{
+    border: double 8px goldenrod;
+    background: url(CR7.jpg);
+    background-size: cover;
+}
+.groove{
+    border: groove 9px chocolate;
+    border-radius:30px;
+    background-color: gold;
+
+}
+.outset{
+    border: outset 6px hotpink;
+    background-color: #fff0f0;
+}
+.inset{
+    border:inset 8px greenyellow;
+    background-color:#FF00FF;
+    border-radius: 70px 60px 40px 80px;
+} 
+.ridge{
+    border:ridge 8px green;
+    color: red;
+    background-color: aquamarine;
+}
+h1{
+    background:url(CR7.jpg);
+    text-align: center;   
+}
+h4{
+    text-align: center;
+    background-color:darkgoldenrod;
+}

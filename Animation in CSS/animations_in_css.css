@@ -1,0 +1,58 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+header, footer {
+    background-color: yellow;
+    color: blue;
+    text-align: center;
+    font-size: 2rem;
+}
+
+p {
+    font-size: 1.3rem;
+    color: white;
+    font-style: italic;
+    width: 100%;
+    height: auto;
+    text-align: center;
+}
+
+.div1 {
+    height: 100px;
+    width: 100%;
+    background-color: blueviolet;
+}
+
+.div1 p {
+    /*animation-name: font-animation;
+    animation-duration: 5s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    */animation:font-animation 3s ease-in-out infinite normal;
+}
+.div2 {
+    height: 100px;
+    width: 100%;
+    background-color: blueviolet;
+}
+
+.div2 p {
+    animation-name: font-animation;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+@keyframes font-animation {
+    0% {
+        font-size: 1rem;
+        color: aqua;
+    }
+    100% {
+        font-size: 1.3rem;
+        color: bisque;
+    }
+}

@@ -1,0 +1,26 @@
+header{
+    background-color: antiquewhite;
+    color: black;
+}
+body{
+    background:url(RONALDO.webp);
+    background-size: cover;
+    text-align: justify;
+    
+}
+@media screen {
+    p{
+        font-size: 20px;
+    }
+}
+@media print{
+    p{
+        font-size: 30px;
+    }
+    img{
+        display: none;
+    }
+    div{
+        width: 50%;
+    }
+}

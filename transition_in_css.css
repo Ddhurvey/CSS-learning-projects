@@ -1,0 +1,35 @@
+#div1{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    margin: 100px;
+    text-align: center;
+    padding: 20px;
+}
+/* #div1:hover{
+    width: 200px;
+    transition-property:all;
+    transition-delay:2s;
+    transition-duration: 1s;
+    background-color: yellow;
+    color:green;
+    transition-timing-function: ease-in-out;
+} */
+#div1:hover{
+    width: 200px;
+    height: 200px;
+    transition-property:height 2s, width 1s;
+    background-color: yellow;
+    transition-duration: 2s;
+    color:green;
+    transition-timing-function:cubic-bezier(0.215, 0.610, 0.355, 1);
+}
+header{
+    background-color: beige;
+}
+footer{
+    background-color: aquamarine;
+}
+body{
+    background-color: chartreuse;
+}

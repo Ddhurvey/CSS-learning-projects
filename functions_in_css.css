@@ -1,0 +1,28 @@
+
+#function{
+    background-color: teal;
+    height: 200px;
+    width: calc(100% - 30%);
+
+}
+h1,h4{
+    background-color: yellow;
+    border: 2px groove red;
+    color: var(--text-color);
+}
+button{
+    padding: 10px 30px;
+    display: flex;
+    justify-self: center;
+    background-color: var(--btn-color);
+    
+}
+a{
+    margin: auto;
+
+}
+:root{
+    --primary-color:teal;
+    --btn-color:lightgray;
+    --text-color:black;
+}

@@ -1,0 +1,130 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+/* For Header */
+header{
+    background-color:#00809D;
+    color: white;
+    display: grid;
+    grid-template-columns: 20% 80%;
+    text-align: center;
+    gap: 10px;
+    height: 20vh;
+    justify-content: center;
+}
+header h1{
+    align-self: center;
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+.logo{
+
+    height: 100%;
+    width: auto;
+    background: url(https://www.citypng.com/public/uploads/preview/tom-and-jerry-logo-text-with-characters-png-701751694789228p8fae0qfhn.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+/* Media Querie for Header */
+@media (max-width:545px){
+    header{
+        display: grid;
+        height: auto;
+        grid-template-columns: 50% 50%;
+        gap:0px;
+    }
+    img{
+        height: 10rem;
+        width: auto;
+        overflow: hidden;
+    }
+}
+
+/* For Navigation */
+nav{
+    background-color:#FCF8DD;
+    height: auto;
+    width: 100%;
+    padding: 5px;
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+    justify-content: space-around;
+    align-items: center;
+}
+nav a{
+    text-decoration: none;
+    background-color:#FFD700;
+    color:black;
+    border: 1px solid  rgba(40, 192, 40, 0.514);
+    border-radius: 5%;
+    font-size: 1.5rem;
+    -webkit-border-radius: 5%;
+    -moz-border-radius: 5%;
+    -ms-border-radius: 5%;
+    -o-border-radius: 5%;
+}
+input{
+    height: 1.5rem;
+}
+footer{
+    background-color: #00809D;
+    color: #FCF8DD;
+    text-align: center;
+}
+
+
+
+/* For main containt */
+.tom{
+    background-color: #FEFFC4;
+    border: 1px solid red;
+    margin: 10px;
+    padding: 10px;
+    width: 45%;
+    height: auto;
+}
+.Jerry{
+    background-color: #FEFFC4;
+    border: 1px solid red;
+    margin: 10px;
+    padding: 10px;
+    width: 45%;
+    height: auto;
+}
+.pets{
+    display: flex;
+    justify-content: space-around;
+}
+div img{
+    height: 100px;
+    width:auto;
+    border: .1px solid gray;
+}
+div h2,p{
+    font-size: 1.5rem;
+    margin: 10px;
+    padding: 10px;
+}
+/* Navigation by main Containt */
+div img{
+    height: 10rem;
+    width:auto;
+    border: .1px solid gray;    
+    display:grid;
+    grid-template-rows: 1rem 1rem;
+    justify-content: center;
+}
+/* Media Query in main Containt */
+@media (max-width:545px){
+    .jerry-image{
+        display: grid;
+        height: 10rem;
+        width: 8rem;
+        grid-template-columns: 1rem 1rem;
+        gap:0px;
+    }
+}

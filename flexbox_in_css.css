@@ -1,0 +1,30 @@
+header,footer{
+    background-color: bisque;
+    color: red;
+    border: 2px dotted rebeccapurple;
+    border-radius: 30px;
+    text-align: center;
+}
+.flex-container{
+    background-color: indianred;
+    display: flex;
+    height: 200px;
+    margin: 20px;
+    /* flex-direction: column; */
+    /* flex-direction: row; */
+    /* flex-wrap: nowrap; */
+    flex-flow: row;
+    /* justify-content: space-around; */
+    justify-content: space-between;
+    justify-content: space-evenly;
+
+    
+}
+.flex-child{
+    background-color: wheat;
+    /* margin: 20px; */
+    padding: 20px;
+    width: 100px;
+    height:20px
+    /* display: inline-block; */
+}
